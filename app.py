@@ -1,7 +1,7 @@
 from fastai.vision.all import *
 import gradio as gr
 
-learn = load_learner('C:\Users\hurst\OneDrive\Desktop\AI-Journey\bear_classification\bear_image_classification.model.pkl')
+learn = load_learner('model.pkl')
 
 categories = ('black', 'grizzly', 'teddy')
 
