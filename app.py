@@ -11,7 +11,7 @@ def classify_image(img):
 
 image = gr.Image(type='pil')
 label = gr.Label()
-examples = ['black.jpg', 'grizzly.jpg', 'teddy.jpg', 'panda.jpg']
+examples = ['black.jpg', 'grizzly.jpg', 'teddy.jpg', 'panda.jpg', 'racoon.jpg']
 
 intf = gr.Interface(fn=classify_image, inputs=image, outputs=label, examples=examples)
 intf.launch(inline=False)
