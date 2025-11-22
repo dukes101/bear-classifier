@@ -1,7 +1,7 @@
 from fastai.vision.all import *
 import gradio as gr
 
-learn = load_learner('model.pkl')
+learn = load_learner('model/model.pkl')
 
 categories = ('black', 'grizzly', 'teddy')
 

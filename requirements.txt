@@ -1,4 +1,5 @@
-fastai==2.7.12
-fastcore==1.5.29
-gradio>=3.0
-numpy>=1.20,<2.0
+fastai
+fastcore
+gradio
+ddgs
+fastdownload
